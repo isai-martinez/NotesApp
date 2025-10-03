@@ -40,6 +40,8 @@ android {
 
 dependencies {
     val nav_version = "2.9.4"
+    val room_version = "2.8.0"
+
     // Jetpack Compose integration
     implementation("androidx.navigation:navigation-compose:$nav_version")
 
@@ -57,7 +59,7 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
 
     // Room dependencies
-    implementation("androidx.room:room-runtime:2.5.0")
+    implementation("androidx.room:room-runtime:$room_version")
     implementation("androidx.room:room-ktx:2.5.0")
     kapt("androidx.room:room-compiler:2.5.0")
 
